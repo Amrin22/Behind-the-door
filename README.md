@@ -2,7 +2,7 @@
 
 A Storyline-style, branching e-learning course for Australian adults on **domestic and family violence**: what it is, how it harms mothers and children, and how to help safely.
 
-**Live course:** open `index.html` (GitHub Pages serves it from the repo root).
+**Live course:** https://tolulope-pedro.github.io/Behind-the-door/.
 
 ## What's inside
 - **96 slides on a 1280×720 stage** that scales to desktop and phone, with a per-slide timeline (Pause, Replay, seek), layers, and a gated Next button that says why it's locked.
